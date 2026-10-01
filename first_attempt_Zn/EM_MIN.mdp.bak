@@ -1,0 +1,35 @@
+cp EM_MIN.mdp EM_MIN.mdp.bak 2>/dev/null || true
+
+cat > EM_MIN.mdp <<'EOF'
+; === Energy minimization (with Zn distance restraints) ===
+integrator       = steep
+nsteps           = 50000
+emtol            = 500
+emstep           = 0.01
+
+cutoff-scheme    = Verlet
+nstlist          = 20
+rlist            = 1.0
+coulombtype      = PME
+rcoulomb         = 1.0
+vdwtype          = Cut-off
+rvdw             = 1.0
+pbc              = xyz
+
+tcoupl           = no
+pcoupl           = no
+
+; Constraints (recommended)
+constraints              = h-bonds
+constraint-algorithm     = lincs
+lincs-iter               = 2
+lincs-order              = 4
+
+; --- Distance restraints for Zn site ---
+disre              = simple
+disre-weighting    = equal
+disre-fc           = 1000
+disre-tau          = 0
+disre-mixed        = no
+EOF
+

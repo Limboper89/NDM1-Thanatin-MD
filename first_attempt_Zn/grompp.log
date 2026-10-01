@@ -1,0 +1,112 @@
+                :-) GROMACS - gmx grompp, 2024.3-conda_forge (-:
+
+Executable:   /home/prince/miniforge3/envs/gmx-2024.3/bin.AVX2_256/gmx
+Data prefix:  /home/prince/miniforge3/envs/gmx-2024.3
+Working dir:  /home/prince/Documents/Bioinformatics/MD/Gromacs
+Command line:
+  gmx grompp -v -f EM_MIN.mdp -c ions.gro -r ions.gro -p topol.top -o em_znbond.tpr -pp processed.top
+
+
+Back Off! I just backed up processed.top to ./#processed.top.6#
+Generating 1-4 interactions: fudge = 0.5
+renumbering atomtypes...
+Atom 1 'ZN' in moleculetype 'Ion_chain_A2' is not bound by a potential or constraint to any other atom in the same moleculetype.
+
+Atom 2 'ZN' in moleculetype 'Ion_chain_A2' is not bound by a potential or constraint to any other atom in the same moleculetype.
+
+NOTE 1 [file zn_bonds.itp, line 10]:
+  In moleculetype 'Ion_chain_A2' 2 atoms are not bound by a potential or
+  constraint to any other atom in the same moleculetype. Although
+  technically this might not cause issues in a simulation, this often means
+  that the user forgot to add a bond/potential/constraint or put multiple
+  molecules in the same moleculetype definition by mistake. Run with -v to
+  get information for each atom.
+
+processing index file...
+Making dummy/rest group for T-Coupling containing 27813 elements
+Making dummy/rest group for Acc. not used containing 27813 elements
+Making dummy/rest group for Freeze containing 27813 elements
+Making dummy/rest group for Energy Mon. containing 27813 elements
+Making dummy/rest group for VCM containing 27813 elements
+Number of degrees of freedom in T-Coupling group rest is 57381.00
+Making dummy/rest group for User1 containing 27813 elements
+Making dummy/rest group for User2 containing 27813 elements
+Making dummy/rest group for Compressed X containing 27813 elements
+Making dummy/rest group for Or. Res. Fit containing 27813 elements
+Making dummy/rest group for QMMM containing 27813 elements
+T-Coupling       has 1 element(s): rest
+Energy Mon.      has 1 element(s): rest
+Acc. not used    has 1 element(s): rest
+Freeze           has 1 element(s): rest
+User1            has 1 element(s): rest
+User2            has 1 element(s): rest
+VCM              has 1 element(s): rest
+Compressed X     has 1 element(s): rest
+Or. Res. Fit     has 1 element(s): rest
+QMMM             has 1 element(s): rest
+The integrator does not provide a ensemble temperature, there is no system ensemble temperature
+
+There was 1 NOTE
+
+Back Off! I just backed up em_znbond.tpr to ./#em_znbond.tpr.1#
+
+GROMACS reminds you: "For the first time we can now mechanically simulate the cognitive process. We can make studies in artificial intelligence. Beyond that, this mechanism can be used to assist humans in learning. As we are going to have more mature students in greater numbers as time goes on, this type of teaching will probably be increasingly important." (Sister Mary Kenneth Keller)
+
+checking input for internal consistency...
+
+Setting the LD random seed to -34615813
+
+processing topology...
+
+Generated 2145 of the 2145 non-bonded parameter combinations
+
+Generated 2145 of the 2145 1-4 parameter combinations
+
+Excluding 3 bonded neighbours molecule type 'Protein_chain_A'
+
+turning H bonds into constraints...
+
+Excluding 3 bonded neighbours molecule type 'Ion_chain_A2'
+
+turning H bonds into constraints...
+
+Excluding 2 bonded neighbours molecule type 'SOL'
+
+turning H bonds into constraints...
+
+Excluding 2 bonded neighbours molecule type 'SOL'
+
+Excluding 1 bonded neighbours molecule type 'NA'
+
+turning H bonds into constraints...
+
+Excluding 1 bonded neighbours molecule type 'CL'
+
+turning H bonds into constraints...
+
+processing coordinates...
+
+double-checking input for internal consistency...
+
+converting bonded parameters...
+
+Atom 1 'ZN' in moleculetype 'Ion_chain_A2' is not bound by a potential or constraint to any other atom in the same moleculetype.
+
+Atom 2 'ZN' in moleculetype 'Ion_chain_A2' is not bound by a potential or constraint to any other atom in the same moleculetype.
+
+initialising group options...
+Analysing residue names:
+There are:   229    Protein residues
+There are:    56        Ion residues
+There are:  8134      Water residues
+Analysing Protein...
+
+The largest distance between excluded atoms is 0.416 nm between atom 2956 and 2964
+Calculating fourier grid dimensions for X Y Z
+Using a fourier grid of 64x64x64, spacing 0.116 0.116 0.116
+
+Estimate for the relative computational load of the PME mesh part: 0.26
+
+This run will generate roughly 2 Mb of data
+
+writing run input file...

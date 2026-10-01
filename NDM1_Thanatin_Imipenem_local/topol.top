@@ -1,0 +1,57 @@
+;
+;	File '/rhome/gwladysr/bigdata/NDM1_Thanatin_Imipenem_260426/topol.top' was generated
+;	By user: unknown (5162)
+;	On host: i25
+;	At date: Sat Jun 27 18:08:40 2026
+;
+;	This is a standalone topology file
+;
+;	Created by:
+;	              :-) GROMACS - gmx pdb2gmx, 2024.3-conda_forge (-:
+;	
+;	Executable:   /opt/linux/rocky/8.x/x86_64/pkgs/gromacs/2024.3/env/bin.AVX2_256/gmx
+;	Data prefix:  /opt/linux/rocky/8.x/x86_64/pkgs/gromacs/2024.3/env
+;	Working dir:  /bigdata/muellerlab/gwladysr/NDM1_Thanatin_Imipenem_260426
+;	Command line:
+;	  gmx pdb2gmx -f /rhome/gwladysr/bigdata/NDM1_Thanatin_Imipenem_260426/protein_zinc_clean.pdb -o /rhome/gwladysr/bigdata/NDM1_Thanatin_Imipenem_260426/protein_processed.gro -p /rhome/gwladysr/bigdata/NDM1_Thanatin_Imipenem_260426/topol.top -ff amber99sb-ildn -water spce -ignh
+;	Force field was read from the standard GROMACS share directory.
+;
+
+; Include forcefield parameters
+#include "amber99sb-ildn.ff/forcefield.itp"
+
+; Include chain topologies
+#include "imipenem.acpype/imipenem_GMX.itp"
+#include "topol_Protein_chain_B.itp"
+#include "topol_Protein_chain_C.itp"
+#include "topol_Ion_chain_C2.itp"
+
+; Include water topology
+#include "amber99sb-ildn.ff/spce.itp"
+
+#ifdef POSRES_WATER
+; Position restraint for each water oxygen
+[ position_restraints ]
+;  i funct       fcx        fcy        fcz
+   1    1       1000       1000       1000
+#endif
+
+; Include topology for ions
+#include "amber99sb-ildn.ff/ions.itp"
+
+[ system ]
+; Name
+Protein in water
+
+[ molecules ]
+; Compound        #mols
+Protein_chain_B     1
+Protein_chain_C     1
+Ion_chain_C2        1
+imipenem            1
+SOL         13079
+NA               41
+CL               45
+
+; ---- GLOBAL HARMONIC Zn-LIGAND RESTRAINTS ----
+#include "zn_bonds.itp"

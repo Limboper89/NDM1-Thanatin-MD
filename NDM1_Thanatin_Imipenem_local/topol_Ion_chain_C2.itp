@@ -1,0 +1,35 @@
+;
+;	File '/rhome/gwladysr/bigdata/NDM1_Thanatin_Imipenem_260426/topol_Ion_chain_C2.itp' was generated
+;	By user: unknown (5162)
+;	On host: i25
+;	At date: Sat Jun 27 18:08:40 2026
+;
+;	This is a include topology file
+;
+;	Created by:
+;	              :-) GROMACS - gmx pdb2gmx, 2024.3-conda_forge (-:
+;	
+;	Executable:   /opt/linux/rocky/8.x/x86_64/pkgs/gromacs/2024.3/env/bin.AVX2_256/gmx
+;	Data prefix:  /opt/linux/rocky/8.x/x86_64/pkgs/gromacs/2024.3/env
+;	Working dir:  /bigdata/muellerlab/gwladysr/NDM1_Thanatin_Imipenem_260426
+;	Command line:
+;	  gmx pdb2gmx -f /rhome/gwladysr/bigdata/NDM1_Thanatin_Imipenem_260426/protein_zinc_clean.pdb -o /rhome/gwladysr/bigdata/NDM1_Thanatin_Imipenem_260426/protein_processed.gro -p /rhome/gwladysr/bigdata/NDM1_Thanatin_Imipenem_260426/topol.top -ff amber99sb-ildn -water spce -ignh
+;	Force field was read from the standard GROMACS share directory.
+;
+
+[ moleculetype ]
+; Name            nrexcl
+Ion_chain_C2        3
+
+[ atoms ]
+;   nr       type  resnr residue  atom   cgnr     charge       mass  typeB    chargeB      massB
+; residue 301 ZN  rtp ZN   q +2.0
+     1         Zn    301     ZN     ZN      1          2       65.4   ; qtot 2
+; residue 302 ZN  rtp ZN   q +2.0
+     2         Zn    302     ZN     ZN      2          2       65.4   ; qtot 4
+
+; Include Position restraint file
+#ifdef POSRES
+#include "posre_Ion_chain_C2.itp"
+#endif
+

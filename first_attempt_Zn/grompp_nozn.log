@@ -1,0 +1,94 @@
+                :-) GROMACS - gmx grompp, 2024.3-conda_forge (-:
+
+Executable:   /home/prince/miniforge3/envs/gmx-2024.3/bin.AVX2_256/gmx
+Data prefix:  /home/prince/miniforge3/envs/gmx-2024.3
+Working dir:  /home/prince/Documents/Bioinformatics/MD/Gromacs
+Command line:
+  gmx grompp -f EM_MIN.mdp -c ions.gro -r ions.gro -p topol.top -n index.ndx -o em_nzn.tpr
+
+
+ERROR 1 [file EM_MIN.mdp, line 31]:
+  Parameter "integrator" doubly defined
+
+
+
+ERROR 2 [file EM_MIN.mdp, line 32]:
+  Parameter "nsteps" doubly defined
+
+
+
+ERROR 3 [file EM_MIN.mdp, line 33]:
+  Parameter "emtol" doubly defined
+
+
+
+ERROR 4 [file EM_MIN.mdp, line 34]:
+  Parameter "emstep" doubly defined
+
+
+
+ERROR 5 [file EM_MIN.mdp, line 36]:
+  Parameter "cutoff-scheme" doubly defined
+
+
+
+ERROR 6 [file EM_MIN.mdp, line 37]:
+  Parameter "nstlist" doubly defined
+
+
+
+ERROR 7 [file EM_MIN.mdp, line 38]:
+  Parameter "rlist" doubly defined
+
+
+
+ERROR 8 [file EM_MIN.mdp, line 39]:
+  Parameter "coulombtype" doubly defined
+
+
+
+ERROR 9 [file EM_MIN.mdp, line 40]:
+  Parameter "rcoulomb" doubly defined
+
+
+
+ERROR 10 [file EM_MIN.mdp, line 41]:
+  Parameter "vdwtype" doubly defined
+
+
+
+ERROR 11 [file EM_MIN.mdp, line 42]:
+  Parameter "rvdw" doubly defined
+
+
+
+ERROR 12 [file EM_MIN.mdp, line 43]:
+  Parameter "pbc" doubly defined
+
+
+
+ERROR 13 [file EM_MIN.mdp, line 45]:
+  Parameter "tcoupl" doubly defined
+
+
+
+ERROR 14 [file EM_MIN.mdp, line 46]:
+  Parameter "pcoupl" doubly defined
+
+
+
+ERROR 15 [file EM_MIN.mdp, line 47]:
+  Parameter "constraints" doubly defined
+
+
+
+-------------------------------------------------------
+Program:     gmx grompp, version 2024.3-conda_forge
+Source file: src/gromacs/fileio/readinp.cpp (line 246)
+
+Fatal error:
+There were 15 errors in input file(s)
+
+For more information and tips for troubleshooting, please check the GROMACS
+website at https://manual.gromacs.org/current/user-guide/run-time-errors.html
+-------------------------------------------------------

@@ -1,0 +1,10 @@
+[ intermolecular_interactions ]
+[ bonds ]
+; ai    aj    funct  r0(nm)  k(kJ/mol/nm^2)
+3707 1569 6  0.200  10000  ; Zn1-HIS120_NE2
+3707 1592 6  0.200  10000  ; Zn1-HIS122_ND1
+3707 2542 6  0.200  10000  ; Zn1-HIS189_NE2
+3708 1627 6  0.195  10000  ; Zn2-ASP124_OD2
+3708 2788  6  0.230  10000  ; Zn2-CYM208_SG
+3708 3397 6  0.200  10000  ; Zn2-HIS250_NE2
+3707 3708 6  0.370  5000   ; Zn1-Zn2

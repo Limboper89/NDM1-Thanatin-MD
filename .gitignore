@@ -1,0 +1,16 @@
+# Python Virtual Environments & Caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# GROMACS Backup & Temporary Files
+#*#
+*~
+.gromacs*
+
+# OS & IDE Files
+.DS_Store
+.vscode/
+.idea/

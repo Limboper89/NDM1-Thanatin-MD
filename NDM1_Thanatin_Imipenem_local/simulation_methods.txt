@@ -1,0 +1,44 @@
+================================================================================
+NDM-1 + Thanatin + Imipenem Complex Molecular Dynamics Simulation Methods
+================================================================================
+
+1. System Preparation & Force Fields
+------------------------------------
+- Protein chains (Thanatin, NDM-1) were parametrized using the Amber99sb-ildn force field.
+- Imipenem ligand was parametrized using the General Amber Force Field (GAFF).
+- Semi-empirical AM1-BCC charges were assigned to the ligand using acpype (charge 0).
+- The complex was assembled with two Zinc ions in the active site.
+
+2. Zinc Coordination Restraints
+-------------------------------
+To maintain the active-site geometry of the dinuclear Zinc center, global harmonic restraints 
+were applied using the [ intermolecular_interactions ] directive at the very end of the topology:
+  - Zn1 coordinating residues: HIS120 (NE2), HIS122 (ND1), HIS189 (NE2)
+  - Zn2 coordinating residues: ASP124 (OD2), CYM208 (SG), HIS250 (NE2)
+  - Harmonic force constants: k = 10000 kJ/mol/nm^2 (r0 matches crystallographic bonds).
+  - Inter-Zinc distance restraint (Zn1 - Zn2): r0 = 0.370 nm, k = 5000 kJ/mol/nm^2.
+
+3. Solvation & Neutralization
+-----------------------------
+- The complex was placed in a cubic box with a minimum distance of 1.0 nm to the boundaries.
+- Solvation was performed using the SPC/E water model.
+- The system was neutralized by adding 41 NA+ and 45 CL- ions to a concentration of 0.15 M NaCl.
+
+4. Energy Minimization (Local PC)
+---------------------------------
+- Energy minimization was carried out using the Steepest Descents integrator.
+- Converged successfully to Fmax < 500 kJ/mol/nm in 2484 steps.
+- Output file: em.gro.
+
+5. Equilibration (HPCC Node i25)
+---------------------------------
+- NVT Equilibration: 250 ps (250,000 steps at dt = 1 fs) at 300 K using the V-rescale thermostat.
+- NPT Equilibration: 500 ps (500,000 steps at dt = 1 fs) at 300 K and 1 bar using the V-rescale thermostat 
+  and the Parrinello-Rahman barostat.
+
+6. Production MD (HPCC Node i25)
+--------------------------------
+- Length: 20 ns (10,000,000 steps at dt = 2 fs) using the V-rescale thermostat (300 K).
+- Pressure coupling was disabled (NVT production).
+- Trajectory writing: compressed coordinate writing (.xtc) enabled every 100 steps (200 fs).
+- Uncompressed coordinates (.trr) writing was disabled to conserve disk space.

@@ -1,0 +1,25 @@
+# This file was created Thu Nov  6 01:19:36 2025
+# Created by:
+#               :-) GROMACS - gmx pairdist, 2024.3-conda_forge (-:
+# 
+# Executable:   /home/prince/miniforge3/envs/gmx-2024.3/bin.AVX2_256/gmx
+# Data prefix:  /home/prince/miniforge3/envs/gmx-2024.3
+# Working dir:  /home/prince/Documents/Bioinformatics/MD/Gromacs
+# Command line:
+#   gmx pairdist -s em_znbond.tpr -f em_znbond.gro -ref 'atomnr 3357' -sel 'atomnr 3046' -o d_3357_3046.xvg
+# gmx pairdist is part of G R O M A C S:
+#
+# Green Red Orange Magenta Azure Cyan Skyblue
+#
+@    title "Minimum distance"
+@    xaxis  label "Time (ps)"
+@    yaxis  label "Distance (nm)"
+@TYPE xy
+@ view 0.15, 0.15, 0.75, 0.85
+@ legend on
+@ legend box on
+@ legend loctype view
+@ legend 0.78, 0.8
+@ legend length 2
+@ s0 legend "atomnr 3046"
+      0.000    0.194

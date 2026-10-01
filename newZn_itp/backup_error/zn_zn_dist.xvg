@@ -1,0 +1,18 @@
+# This file was created Thu Nov  6 23:49:20 2025
+# Created by:
+#               :-) GROMACS - gmx distance, 2024.3-conda_forge (-:
+# 
+# Executable:   /home/prince/miniforge3/envs/gmx-2024.3/bin.AVX2_256/gmx
+# Data prefix:  /home/prince/miniforge3/envs/gmx-2024.3
+# Working dir:  /home/prince/Documents/Bioinformatics/MD/Gromacs/newZn_itp
+# Command line:
+#   gmx distance -s em_zn.tpr -f em_zn.gro -select 'atomnr 3356 3357' -oall zn_zn_dist.xvg
+# gmx distance is part of G R O M A C S:
+#
+# Getting the Right Output Means no Artefacts in Calculating Stuff
+#
+@    title "Distance"
+@    xaxis  label "Time (ps)"
+@    yaxis  label "Distance (nm)"
+@TYPE xy
+      0.000    0.459
