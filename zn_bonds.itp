@@ -1,0 +1,16 @@
+[ intermolecular_interactions ]
+[ bonds ]
+; ai    aj     funct   r0(nm)   k (kJ/mol/nm^2)
+; Zn301 (3356) coordination
+3356 1218     6     0.200    10000   ; His120 NE2
+3356 1241     6     0.200    10000   ; His122 ND1
+3356 2191     6     0.200    10000   ; His189 NE2
+
+; Zn302 (3357) coordination
+3357 2437     6     0.230    10000   ; Cys208 SG
+3357 1276     6     0.195    10000   ; Asp124 OD2
+3357 3046     6     0.200    10000   ; His250 NE2
+
+; Inter-Zn linkage
+3356 3357     6     0.340     5000   ; Zn–Zn
+
